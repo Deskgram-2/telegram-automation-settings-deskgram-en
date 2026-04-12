@@ -1,0 +1,72 @@
+# Telegram Automation Settings with Deskgram 2
+
+![Settings Main](assets/screenshots/settings__main__en.png)
+
+Settings in Deskgram 2 is the system section where core program parameters are configured: base connections, system options, API keys, AI providers, and notifications. It is one of the main infrastructure layers before active work with Telegram modules starts.
+
+[Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en) | [Website](https://deskgram2.com/) | [Telegram Bot](https://t.me/DG2welcomebot) | [Web Preview](https://deskgram2.com/web-preview)
+
+## About the section
+
+| Parameter | What is inside |
+|---|---|
+| Main task | Configure the core system parameters of Deskgram 2 |
+| Useful for | Preparing the platform before active Telegram automation |
+| Important zones | Main settings, system options, API keys, notifications |
+| Helps with | Connections, AI providers, interface behavior, shared setup |
+| Related sections | Proxy Manager, Account Manager, Neuro Commenting |
+
+## What it can do
+
+- store the core program parameters;
+- manage system and interface options;
+- connect API keys and AI providers;
+- control notifications and shared behavior;
+- keep infrastructure preparation in one visible place.
+
+## Quick start
+
+1. Open the main settings and review the base parameters.
+2. Configure system options and interface behavior.
+3. Add API keys and AI providers if needed.
+4. Save the infrastructure setup before launching modules.
+
+## Interface highlight
+
+### Main settings screen
+
+![Settings Main Screen](assets/screenshots/settings__main__en.png)
+
+## When it is especially useful
+
+- when you prepare Deskgram 2 for the first time;
+- when AI modules and external APIs are part of the workflow;
+- when shared program behavior should stay centralized;
+- when infrastructure should be configured before execution begins.
+
+## Why it is more convenient than scattered configuration
+
+| Manual approach | Settings in Deskgram 2 |
+|---|---|
+| Parameters are spread across multiple windows | Core settings stay in one section |
+| API and system options are easy to miss | There is one preparation point for the platform |
+| Infrastructure is configured on the fly | The environment can be prepared in advance |
+| Notifications and behavior feel disconnected | Shared configuration is centralized |
+| Order is hard to maintain over time | The settings section keeps the system under control |
+
+## Related repositories
+
+- [Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en)
+- [Proxy Manager](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-en)
+- [Account Manager](https://github.com/Deskgram-2/telegram-account-manager-deskgram-en)
+- [Neuro Commenting](https://github.com/Deskgram-2/telegram-neuro-commenting-deskgram-en)
+
+## FAQ
+
+### When is the best time to review settings?
+
+Before launching active modules, so the infrastructure is already prepared.
+
+### Why are API keys and AI providers handled here?
+
+Because this section is the shared system-level setup point for those integrations.
