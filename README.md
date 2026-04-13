@@ -31,6 +31,14 @@ Settings in Deskgram 2 is the system section where core program parameters are c
 3. Add API keys and AI providers if needed.
 4. Save the infrastructure setup before launching modules.
 
+## Which modules depend on these settings most often
+
+- [Neuro Commenting](https://github.com/Deskgram-2/telegram-neuro-commenting-deskgram-en), when AI providers and shared system options matter;
+- [Direct Messaging](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram-en), when stable notifications and global behavior are important;
+- [Account Manager](https://github.com/Deskgram-2/telegram-account-manager-deskgram-en), when you are preparing the infrastructure layer first;
+- [Proxy Manager](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-en), when account grids depend on consistent environment settings;
+- [Task Manager](https://github.com/Deskgram-2/telegram-task-manager-deskgram-en), when you want the control layer ready before operations begin.
+
 ## Interface highlight
 
 ### Main settings screen
@@ -68,6 +76,8 @@ Settings in Deskgram 2 is the system section where core program parameters are c
 - [Proxy Manager](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-en)
 - [Account Manager](https://github.com/Deskgram-2/telegram-account-manager-deskgram-en)
 - [Neuro Commenting](https://github.com/Deskgram-2/telegram-neuro-commenting-deskgram-en)
+- [Direct Messaging](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram-en)
+- [Task Manager](https://github.com/Deskgram-2/telegram-task-manager-deskgram-en)
 
 ## FAQ
 
