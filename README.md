@@ -37,6 +37,14 @@ Settings in Deskgram 2 is the system section where core program parameters are c
 
 ![Settings Main Screen](assets/screenshots/settings__main__en.png)
 
+### System settings
+
+![Settings System](assets/screenshots/settings__system__en.png)
+
+### API keys and AI providers
+
+![Settings API Keys](assets/screenshots/settings__api-keys__en.png)
+
 ## When it is especially useful
 
 - when you prepare Deskgram 2 for the first time;
