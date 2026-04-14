@@ -70,6 +70,22 @@ Settings in Deskgram 2 is the system section where core program parameters are c
 | Notifications and behavior feel disconnected | Shared configuration is centralized |
 | Order is hard to maintain over time | The settings section keeps the system under control |
 
+## Use cases
+
+- first-time Deskgram 2 system setup before infrastructure and execution modules go live;
+- connecting AI providers before [Neuro Commenting](https://github.com/Deskgram-2/telegram-neuro-commenting-deskgram-en) and related AI workflows;
+- standardizing the environment before a large campaign with multiple operators or modules;
+- reviewing global behavior, notifications, and API readiness before launch.
+
+## What to choose: Settings or Account Manager
+
+| If your goal is | Better fit |
+|---|---|
+| Prepare API keys, shared behavior, and global system parameters | `Settings` |
+| Organize the working Telegram account base | [Account Manager](https://github.com/Deskgram-2/telegram-account-manager-deskgram-en) |
+| Check overall platform readiness before launch | `Settings` |
+| Group accounts for specific workflows | [Account Manager](https://github.com/Deskgram-2/telegram-account-manager-deskgram-en) |
+
 ## Related repositories
 
 - [Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en)
